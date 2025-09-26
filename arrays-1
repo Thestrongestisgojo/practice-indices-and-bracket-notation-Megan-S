@@ -1,0 +1,33 @@
+let library = [
+  ["The Hobbit", "Inception", "1984"],           // Shelf 0
+  ["Interstellar", "Pride and Prejudice", "Coco"], // Shelf 1
+  ["Moby Dick", "The Matrix", "The Great Gatsby"]  // Shelf 2
+];
+
+console.log(library[0][0]); // The Hobbit
+console.log(library[0][1]); // Inception
+console.log(library[0][2]); // 1984
+
+console.log(library[1][0]); // Interstellar
+console.log(library[1][1]); // Pride and Prejudice
+console.log(library[1][2]); // Coco
+
+console.log(library[2][0]); // Moby Dick
+console.log(library[2][1]); // The Matrix
+console.log(library[2][2]); // The Great Gatsby
+
+let row = 0;
+let item = 0;
+console.log(library[row][item]); // The Hobbit
+
+row = 1;
+item = 1;
+console.log(library[row][item]); // Pride and Prejudice
+
+row = 2;
+item = 2;
+console.log(library[row][item]); // The Great Gatsby
+
+for (let item = 0; item < library[1].length; item++) {
+  console.log(library[1][item]);
+}
